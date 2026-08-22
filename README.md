@@ -1,7 +1,7 @@
-<h1 align="center">madhav 1337</h1>
+<h1 align="center">Madhav1337</h1>
 
 <p align="center">
-  cybersecurity · code · curiosity
+  cybersecurity · code 
 </p>
 
 <p align="center">
