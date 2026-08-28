@@ -1,4 +1,4 @@
-<h1 align="center">Madhav1337</h1>
+<h1 align="center">madhav1337</h1>
 
 <p align="center">
   cybersecurity · code 
